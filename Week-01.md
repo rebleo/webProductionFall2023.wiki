@@ -6,4 +6,4 @@
 * Creating an HTML page with a text editor and uploading via an SFTP client
 
 #### Post a link to HW one by your name below:
-* Rebecca - [my great assignment 1](http://www.google.com)
+* Rebecca - [my great assignment 1](https://fmundergrad.hunter.cuny.edu/~leopoldrebecca/assignment_01.html)
