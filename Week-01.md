@@ -10,3 +10,4 @@
 * Sanjana - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~Sanjanah/Assignment_1.html)
 * Xiaohan - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_1.html)
 * Nishat - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_1.html)
+* Ziyu - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~ziyuw/Assignment_1.html)
