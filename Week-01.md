@@ -14,4 +14,5 @@
 * Wenting - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~linw/medp150/homework1/Assignment_1.html)
 * Anthony - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment1.html)
 * Samantha - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~huangsa/medp285/assignment_1.html)
+* Britney - [Assignment 1] (https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment_1.html)
 * Elizabeth - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~defuriae/medp285/assignment_1)
