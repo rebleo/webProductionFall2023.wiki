@@ -11,3 +11,4 @@
 * Xiaohan - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_1.html)
 * Nishat - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_1.html)
 * Ziyu - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~ziyuw/Assignment_1.html)
+* Wenting - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~linw/medp150/homework1/Assignment_1.html)
