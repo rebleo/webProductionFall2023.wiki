@@ -17,3 +17,4 @@
 * Britney - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment_1.html)
 * Elizabeth - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~defuriae/medp285/assignment_1)
 * Wanyun - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~dongw/assignment_01.html)
+*Qijuan -[Assignment 1](https://fmundergrad.hunter.cuny.edu/~yeq/assignment_01.html)
