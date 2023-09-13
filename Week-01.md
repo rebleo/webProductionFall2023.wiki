@@ -19,3 +19,4 @@
 * Wanyun - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~dongw/assignment_01.html)
 * Qijuan -[Assignment 1](https://fmundergrad.hunter.cuny.edu/~yeq/assignment_01.html)
 * Alba -[Assignment 1](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_1/)
+* Jiayi - [Assignment 1] (https://fmundergrad.hunter.cuny.edu/~linj/Assignment_01)
