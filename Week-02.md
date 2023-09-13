@@ -9,4 +9,4 @@
 * Britney -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment_2.html)
 * Alba -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_2/index.html)
 * Anthony -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment2.html)
-* Wenting -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~linw/Sites/medp285/homework2/Assignment2.html)
+* Wenting -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework2/Assignment_2.html)
