@@ -19,3 +19,4 @@
 * Wanyun - [Assignment 1](https://fmundergrad.hunter.cuny.edu/~dongw/assignment_01.html)
 * Qijuan -[Assignment 1](https://fmundergrad.hunter.cuny.edu/~yeq/assignment_01.html)
 * Alba -[Assignment 1](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_1/)
+* Gabrielle - [Assignment 1] (sftp://fmundergrad.hunter.cuny.edu/Volumes/ThunderBay/UGRAD2022/barrowg/WebProductionFall2023/Assignment_01.html)
