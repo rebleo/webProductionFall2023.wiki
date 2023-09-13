@@ -4,3 +4,4 @@
 * xiaohan -- [assignment 2](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_2.html)
 * Wanyun -- [assignment 2](https://fmundergrad.hunter.cuny.edu/~dongw/Assignment%2002.html)
 * Elizabeth -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~defuriae/medp285/week2/Assignment_2.html)
+* Nishat -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_2.html)
