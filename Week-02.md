@@ -8,4 +8,4 @@
 * Nishat -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_2.html)
 * Britney -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment_2.html)
 * Alba -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_2/index.html)
-* Anthony -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gonzalezae/Assignment2.html)
+* Anthony -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment2.html)
