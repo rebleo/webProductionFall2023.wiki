@@ -10,3 +10,4 @@
 * Alba -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_2/index.html)
 * Anthony -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment2.html)
 * Wenting -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework2/Assignment_2.html)
+* Qijuan--[Assignment 2](https://fmundergrad.hunter.cuny.edu/~yeq/Assignment_02.html)
