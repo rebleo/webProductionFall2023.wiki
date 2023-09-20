@@ -12,6 +12,6 @@
 * Jiayi
 * Wenting
 * Sandiza
-* Xiaohan
+* Xiaohan -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_3_Page1.html)
 * Qijaun
 * Elizabeth
