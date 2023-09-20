@@ -1,6 +1,7 @@
 Welcome to the webProductionFall2023 wiki!
 #### MEDP 285 Fall 2023
 ##### Class participants:
+* rebecca - [reb's wacky world](https://fmundergrad.hunter.cuny.edu/~leopoldrebecca/)
 
 Ziyu - [Home Page](https://fmundergrad.hunter.cuny.edu/~ziyuw/)
 
