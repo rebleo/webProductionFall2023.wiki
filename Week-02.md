@@ -12,3 +12,4 @@
 * Wenting -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework2/Assignment_2.html)
 * Qijuan--[Assignment 2](https://fmundergrad.hunter.cuny.edu/~yeq/Assignment_02.html)
 * Samantha -- [Assignment 2](https://fmundergraduate.hunter.cuny.edu/~huangsa/MEDP285/Assignment_2.html)
+* Jiayi -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~linj/assignment_02.html)
