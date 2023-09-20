@@ -14,4 +14,4 @@
 * Samantha -- [Assignment 2](https://fmundergraduate.hunter.cuny.edu/~huangsa/MEDP285/Assignment_2.html)
 * Jiayi -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~linj/assignment_02.html)
 * Gabby -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~barrowg/Assignment02.html)
-* Ziyu -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~ziyuw/Assignment_2.html)
+* Ziyu -- [Assignment 2](https://fmundergrad.hunter.cuny.edu/~ziyuw/Assignment_2.html)
