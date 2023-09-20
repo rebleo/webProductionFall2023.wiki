@@ -3,8 +3,8 @@ Welcome to the webProductionFall2023 wiki!
 ##### Class participants:
 * rebecca - [reb's wacky world](https://fmundergrad.hunter.cuny.edu/~leopoldrebecca/)
 
-Ziyu - [Home Page](https://fmundergrad.hunter.cuny.edu/~ziyuw/)
+* Ziyu - [Home Page](https://fmundergrad.hunter.cuny.edu/~ziyuw/)
 
-Xiaohan - [Home Page](https://fmundergrad.hunter.cuny.edu/~sunx/)
+* Xiaohan - [Home Page](https://fmundergrad.hunter.cuny.edu/~sunx/)
 
-Wanyun - [Home Page](https://fmundergrad.hunter.cuny.edu/~dongw/)
+* Wanyun - [Home Page](https://fmundergrad.hunter.cuny.edu/~dongw/)
