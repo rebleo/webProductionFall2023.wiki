@@ -7,7 +7,7 @@
 * Samantha
 * Britney -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment3/Assignment_3.html)
 * Sanjana -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~Sanjanah/Assignment_3.html)
-* Nishat
+* Nishat -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_3.html)
 * Antonio
 * Jiayi
 * Wenting
