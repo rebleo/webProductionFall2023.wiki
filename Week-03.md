@@ -3,7 +3,7 @@
 * Gabby
 * Wanyun
 * Alba
-* Anthony
+* Anthony -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment3.html)
 * Samantha
 * Britney
 * Sanjana
