@@ -1,4 +1,4 @@
-Berner's Lee Responses:
+Jon Berger Responses:
 * Gabby
 * Wanyun
 * Alba
