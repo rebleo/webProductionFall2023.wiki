@@ -13,5 +13,5 @@
 * Wenting -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework3/Assignment_3.1.html)
 * Sandiza
 * Xiaohan -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_3_Page1.html)
-* Qijaun
+* Qijuan--[Assignment 3](https://fmundergrad.hunter.cuny.edu/~yeq/assignment_03.html)
 * Elizabeth
