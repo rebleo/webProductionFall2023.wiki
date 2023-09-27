@@ -4,7 +4,7 @@
 * Wanyun
 * Alba  -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_3/index.html)
 * Anthony -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment3.html)
-* Samantha
+* Samantha --[Assignment 3](https://fmundergraduate.hunter.cuny.edu/~huangsa/MEDP285/Assignment_3.html)
 * Britney -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment3/Assignment_3.html)
 * Sanjana -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~Sanjanah/Assignment_3.html)
 * Nishat -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_3.html)
