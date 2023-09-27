@@ -9,7 +9,7 @@
 * Sanjana -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~Sanjanah/Assignment_3.html)
 * Nishat -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_3.html)
 * Antonio
-* Jiayi
+* Jiayi -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~linj/assignment_03.html)
 * Wenting -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework3/Assignment_3.1.html)
 * Sandiza
 * Xiaohan -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_3_Page1.html)
