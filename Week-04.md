@@ -5,7 +5,7 @@ Jon Berger Responses:
 * Anthony
 * Samantha
 * Britney -- [ways of 👀 ](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment4/Assignment_4.html)
-* Sanjana
+* Sanjana -- [Assignment 4 ](https://fmundergrad.hunter.cuny.edu/~Sanjanah/Assignment_4.html)
 * Nishat
 * Antonio
 * Jiayi
