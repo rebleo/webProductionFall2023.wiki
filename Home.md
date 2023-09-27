@@ -12,3 +12,5 @@ Welcome to the webProductionFall2023 wiki!
 * Britney - [⭐](https://fmundergrad.hunter.cuny.edu/~huiracochab/)
 
 * Sanjana - [Home Page](https://fmundergrad.hunter.cuny.edu/~Sanjanah/)
+
+*Qijuan -[Home Page](https://fmundergrad.hunter.cuny.edu/~yeq/)
