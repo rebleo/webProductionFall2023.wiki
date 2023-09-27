@@ -15,3 +15,4 @@
 * Xiaohan -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_3_Page1.html)
 * Qijuan--[Assignment 3](https://fmundergrad.hunter.cuny.edu/~yeq/assignment_03.html)
 * Elizabeth
+* Ziyu -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~ziyuw/Assignment_3_Homepage.html)
