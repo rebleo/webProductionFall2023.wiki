@@ -13,4 +13,4 @@ Welcome to the webProductionFall2023 wiki!
 
 * Sanjana - [Home Page](https://fmundergrad.hunter.cuny.edu/~Sanjanah/)
 
-*Qijuan -[Home Page](https://fmundergrad.hunter.cuny.edu/~yeq/)
+* Qijuan -[Home Page](https://fmundergrad.hunter.cuny.edu/~yeq/)
