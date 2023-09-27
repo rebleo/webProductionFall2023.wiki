@@ -15,4 +15,4 @@ Welcome to the webProductionFall2023 wiki!
 
 * Anthony - [🌴🤙🏽](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/)
 
-* Nishat- [Home Page] (https://fmundergrad.hunter.cuny.edu/~jahann/)
+* Nishat- [Home Page](https://fmundergrad.hunter.cuny.edu/~jahann/)
