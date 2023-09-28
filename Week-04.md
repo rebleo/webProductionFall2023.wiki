@@ -12,5 +12,5 @@ Jon Berger Responses:
 * Wenting
 * Sandiza
 * Xiaohan -- [Assignment 4](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_4.html)
-* Qijaun
+* Qijuan--[Assignment 4](https://fmundergrad.hunter.cuny.edu/~yeq/Assignment_04.html)
 * Elizabeth
