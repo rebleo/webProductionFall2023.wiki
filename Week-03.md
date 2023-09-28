@@ -14,5 +14,5 @@
 * Sandiza
 * Xiaohan -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_3_Page1.html)
 * Qijuan--[Assignment 3](https://fmundergrad.hunter.cuny.edu/~yeq/assignment_03.html)
-* Elizabeth
+* Elizabeth -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~defuriae/medp285/week3/Assignment3.html)
 * Ziyu -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~ziyuw/Assignment_3_Homepage.html)
