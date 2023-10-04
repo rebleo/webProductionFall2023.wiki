@@ -4,7 +4,7 @@
 * Alba
 * Anthony -- [The Magic of Net.Art](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment5.html)
 * Samantha
-* Britney
+* Britney -- [net.🎨](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment5/Assignment5.html)
 * Sanjana  -- [Assignment 5](https://fmundergrad.hunter.cuny.edu/~Sanjanah/Assignment_5.html)
 * Nishat -- [Assignment 5](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_5.html)
 * Antonio
