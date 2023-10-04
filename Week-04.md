@@ -3,7 +3,7 @@ Jon Berger Responses:
 * Wanyun
 * Alba -- [Assignment 4](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_4/index.html)
 * Anthony -- [Assignment 4](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment4.html)
-* Samantha
+* Samantha --[Assignment 4](https://fmundergraduate.hunter.cuny.edu/~huangsa/MEDP285/Assignment_4.html)
 * Britney -- [ways of 👀 ](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment4/Assignment_4.html)
 * Sanjana -- [Assignment 4 ](https://fmundergrad.hunter.cuny.edu/~Sanjanah/Assignment_4.html)
 * Nishat -- [Assignment 4 ](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_4.html)
