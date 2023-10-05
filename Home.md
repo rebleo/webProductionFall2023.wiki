@@ -1,7 +1,6 @@
 Welcome to the webProductionFall2023 wiki!
 #### MEDP 285 Fall 2023
 ##### Class participants:
-* Ziyu - [Home Page](https://fmundergrad.hunter.cuny.edu/~ziyuw/)
 * Xiaohan - [Home Page](https://fmundergrad.hunter.cuny.edu/~sunx/)
 * Britney - [⭐](https://fmundergrad.hunter.cuny.edu/~huiracochab/)
 * Sanjana - [Home Page](https://fmundergrad.hunter.cuny.edu/~Sanjanah/)
@@ -27,6 +26,6 @@ Welcome to the webProductionFall2023 wiki!
 * Wenting
 * Sandiza
 * Xiaohan
-* Ziyu
+* Ziyu -- [Home Page](https://fmundergrad.hunter.cuny.edu/~ziyuw/)
 * Qijaun
 * Elizabeth
