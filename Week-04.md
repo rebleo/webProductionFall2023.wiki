@@ -12,6 +12,6 @@ Jon Berger Responses:
 * Wenting -- [Assignment 4](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework4/Assignment_4.html)
 * Sandiza
 * Xiaohan -- [Assignment 4](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_4.html)
-* Ziyu
+* Ziyu -- [Assignment 4](https://fmundergrad.hunter.cuny.edu/~ziyuw/Assignment_4.html)
 * Qijuan--[Assignment 4](https://fmundergrad.hunter.cuny.edu/~yeq/Assignment_04.html)
 * Elizabeth
