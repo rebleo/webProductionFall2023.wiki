@@ -9,7 +9,7 @@
 * Nishat -- [Assignment 5](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_5.html)
 * Antonio
 * Jiayi
-* Wenting
+* Wenting -- [Assignment 5](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework5/Assignment_5.html)
 * Sandiza
 * Xiaohan -- [Assignment 5](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_5.1.html)
 * Ziyu
