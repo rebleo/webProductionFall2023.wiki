@@ -3,7 +3,7 @@
 * Wanyun
 * Alba -- [Assignment 5](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_5/index.html)
 * Anthony -- [The Magic of Net.Art](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment5.html)
-* Samantha
+* Samantha --[Assignment 5](https://fmundergraduate.hunter.cuny.edu/~huangsa/MEDP285/Assignment_5.html)
 * Britney -- [net.🎨](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/Assignment5/Assignment5.html)
 * Sanjana  -- [Assignment 5](https://fmundergrad.hunter.cuny.edu/~Sanjanah/Assignment_5.html)
 * Nishat -- [Assignment 5](https://fmundergrad.hunter.cuny.edu/~jahann/Assignment_5.html)
