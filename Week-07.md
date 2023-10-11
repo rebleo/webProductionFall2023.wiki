@@ -2,7 +2,7 @@ Assignment 06 --> please post you + your partner's name next to the artwork you 
 * Gabby + Alba 
 * Anthony + Britney
 * Sanjana + Nishat
-* Sandiza + Elizabeth
+* EverythingIveEverWantedtoKnow.com 🟰 Sandiza + Elizabeth
 * Samantha + Xiaohan
 
 ##### the following people need to be in touch with me to have a partner assigned:
