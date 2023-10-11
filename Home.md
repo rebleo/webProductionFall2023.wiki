@@ -21,7 +21,7 @@ Welcome to the webProductionFall2023 wiki!
 * Antonio
 * Jiayi
 * Wenting -- [Home Page](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework1/index.html)
-* Sandiza
+* Sandiza -- [syntax](http://.google.com)
 * Xiaohan
 * Ziyu -- [Home Page](https://fmundergrad.hunter.cuny.edu/~ziyuw/)
 * Qijaun
