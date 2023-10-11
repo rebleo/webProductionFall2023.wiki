@@ -5,7 +5,7 @@ Assignment 06 --> please post you + your partner's name next to the artwork you 
 * Sandiza + Elizabeth
 * Samantha + Xiaohan
 
-### the following people need to be in touch with me to have a partner assigned:
+##### the following people need to be in touch with me to have a partner assigned:
 * Wanyun
 * Antonio
 * Jiayi
