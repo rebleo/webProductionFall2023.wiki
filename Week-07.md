@@ -1,17 +1,14 @@
 Assignment 06 --> please post you + your partner's name next to the artwork you would like to present on. Along with a selfie from your meeting.
-* Gabby
+* Gabby + Alba 
+* Anthony + Britney
+* Sanjana + Nishat
+* Sandiza + Elizabeth
+* Samantha + Xiaohan
+
+### the following people need to be in touch with me to have a partner assigned:
 * Wanyun
-* Alba
-* Anthony
-* Samantha
-* Britney
-* Sanjana
-* Nishat
 * Antonio
 * Jiayi
 * Wenting
-* Sandiza
-* Xiaohan
 * Ziyu
 * Qijaun
-* Elizabeth
