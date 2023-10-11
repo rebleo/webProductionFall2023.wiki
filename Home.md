@@ -10,8 +10,7 @@ Welcome to the webProductionFall2023 wiki!
 * Antonio-[Home Page](https://fmundergrad.hunter.cuny.edu/~lezamaa/webpro2023/index.html)
 * Wenting -- [Home Page](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework1/index.html)
 * Jiayi -- [Home Page](https://fmundergrad.hunter.cuny.edu/~linj/homepage.html)
-
-* Gabby
+* Gabby -- [Home Page](https://fmundergrad.hunter.cuny.edu/~barrowg/homepage.html)
 * Wanyun --[Home Page](http://127.0.0.1:5500/Main/Homepage.html)
 * Alba -- [Home Page](https://fmundergrad.hunter.cuny.edu/~gonzaleza/alba's_homepage/index.html)
 * Anthony -- [🌴🤙🏽](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/)
