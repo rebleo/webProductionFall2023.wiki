@@ -4,11 +4,9 @@ Assignment 06 --> please post you + your partner's name next to the artwork you 
 * Sanjana + Nishat
 * EverythingIveEverWantedtoKnow.com 🟰 Sandiza + Elizabeth
 * Samantha + Xiaohan
+* Jiayi + Wenting + Ziyu
 
 ##### the following people need to be in touch with me to have a partner assigned:
 * Wanyun
 * Antonio
-* Jiayi
-* Wenting
-* Ziyu
 * Qijaun
