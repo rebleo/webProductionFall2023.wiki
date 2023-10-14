@@ -3,7 +3,7 @@ Assignment 06 --> please post you + your partner's name next to the artwork you 
 * Anthony + Britney
 * Sanjana + Nishat
 * EverythingIveEverWantedtoKnow.com 🟰 Sandiza + Elizabeth
-* Samantha + Xiaohan -- [Nasty Nets]{https://anthology.rhizome.org/nasty-nets}
+* Samantha + Xiaohan -- [Nasty Nets](https://anthology.rhizome.org/nasty-nets)
 * Jiayi + Wenting
 * Ziyu + Qijaun
 
