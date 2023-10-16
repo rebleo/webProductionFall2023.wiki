@@ -6,8 +6,7 @@ Assignment 06 --> please post you + your partner's name next to the artwork you 
 * Samantha + Xiaohan -- [Nasty Nets](https://anthology.rhizome.org/nasty-nets)
 * Jiayi + Wenting
 * Ziyu + Qijaun
+* Wanyun + Antonio
 
-##### the following people need to be in touch with me to have a partner assigned:
-* Wanyun
-* Antonio
+
 
