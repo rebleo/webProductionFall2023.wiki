@@ -2,7 +2,7 @@ Welcome to the webProductionFall2023 wiki!
 #### MEDP 285 Fall 2023
 ##### Class participants:
 * Gabby -- [Home Page](https://fmundergrad.hunter.cuny.edu/~barrowg/homepage.html)
-* Wanyun --[[Home Page](https://fmundergrad.hunter.cuny.edu/~dongw/Homepage.html)
+* Wanyun --[Home Page](https://fmundergrad.hunter.cuny.edu/~dongw/Homepage.html)
 * Alba -- [Home Page](https://fmundergrad.hunter.cuny.edu/~gonzaleza/alba's_homepage/index.html)
 * Anthony -- [🌴🤙🏽](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/)
 * Samantha -- [Home Page](https://fmundergraduate.hunter.cuny.edu/~huangsa/index.html)
