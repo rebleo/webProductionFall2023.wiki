@@ -1,5 +1,6 @@
 Assignment 06 --> please post you + your partner's name next to the artwork you would like to present on. Along with a selfie from your meeting.
-* Gabby + Alba --[skinonskinonskin](https://anthology.rhizome.org/skinonskinonskin) ![Selfie](https://fmundergrad.hunter.cuny.edu/~barrowg/selfie.JPEG)
+* Gabby + Alba --[skinonskinonskin](https://anthology.rhizome.org/skinonskinonskin)
+(https://fmundergrad.hunter.cuny.edu/~barrowg/selfie.JPEG)
 * Anthony + Britney --[Claves Angelicae](https://rites.clavesangelicae.com) ![Selfie] 
 (https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Selfie.jpeg)
 * Sanjana + Nishat -- [Neen](https://anthology.rhizome.org/neen)
