@@ -1,5 +1,5 @@
 Assignment 06 --> please post you + your partner's name next to the artwork you would like to present on. Along with a selfie from your meeting.
-* Gabby + Alba 
+* Gabby + Alba --[skinonskinonskin](https://anthology.rhizome.org/skinonskinonskin)
 * Anthony + Britney --[Claves Angelicae](https://rites.clavesangelicae.com)
 * Sanjana + Nishat -- [Neen](https://anthology.rhizome.org/neen)
 * Sandiza + Elizabeth 🟰 [EverythingIveEverWantedtoKnow.com](https://anthology.rhizome.org/everythingiveeverwantedtoknow-com) 
