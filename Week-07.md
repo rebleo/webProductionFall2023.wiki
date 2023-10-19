@@ -7,7 +7,7 @@ Assignment 06 --> please post you + your partner's name next to the artwork you 
 * Sandiza + Elizabeth 🟰 [EverythingIveEverWantedtoKnow.com](https://anthology.rhizome.org/everythingiveeverwantedtoknow-com) 
 * Samantha + Xiaohan -- [Nasty Nets](https://anthology.rhizome.org/nasty-nets)
 * Jiayi + Wenting -- [Out 4 Pizza](https://anthology.rhizome.org/out_4_pizza)
-* Ziyu + Qijaun -- [RMB CITY](https://anthology.rhizome.org/rmb-city)
+* Ziyu + Qijuan -- [RMB CITY](https://anthology.rhizome.org/rmb-city)
 * Wanyun + Antonio -- [The Revolving Internet](https://anthology.rhizome.org/the-revolving-internet)
 
 
