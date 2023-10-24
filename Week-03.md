@@ -1,6 +1,6 @@
 #### Post a link to Assignment 3 by your name below:
 
-* Gabby
+* Gabby -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~barrowg/assignment3/assignment0301.html)
 * Wanyun -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~dongw/Assignment_03_1.html)
 * Alba  -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gonzaleza/assignment_3/index.html)
 * Anthony -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/Assignment3.html)
