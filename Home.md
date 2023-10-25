@@ -12,7 +12,7 @@ Welcome to the webProductionFall2023 wiki!
 * Antonio -- [Home Page](https://fmundergrad.hunter.cuny.edu/~lezamaa/webpro2023/index.html)
 * Jiayi -- [Home Page](https://fmundergrad.hunter.cuny.edu/~linj/homepage.html)
 * Wenting -- [Home Page](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework1/index.html)
-* Sandiza -- [syntax](http://.google.com)
+* Sandiza -- [Home Page ](http://fmundergrad.hunter.cuny.edu/~ssultana/index.html)
 * Xiaohan. -- [Home Page](https://fmundergrad.hunter.cuny.edu/~sunx/)
 * Ziyu -- [Home Page](https://fmundergrad.hunter.cuny.edu/~ziyuw/)
 * Qijuan -- [Home Page](https://fmundergrad.hunter.cuny.edu/~yeq/)
