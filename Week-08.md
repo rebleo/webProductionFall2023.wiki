@@ -5,3 +5,4 @@
   * group 3 Britney & Anthony -- [presentation](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/PairProgrammingProjectHub.html)
   * group 4 Ziyu & Qijuan -- [RMB City](https://fmundergrad.hunter.cuny.edu/~ziyuw/RMBCity_HomePage.html)
  * group 5 Sanjana and Nishat -- [Neen](https://neen.glitch.me)
+  * group 6 Wenting & Jiayi -- [presentation](https://fmundergrad.hunter.cuny.edu/~linw/medp285/Project/index_.html)
