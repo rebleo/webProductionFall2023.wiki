@@ -15,5 +15,5 @@ Welcome to the webProductionFall2023 wiki!
 * Sandiza -- [syntax](http://.google.com)
 * Xiaohan. -- [Home Page](https://fmundergrad.hunter.cuny.edu/~sunx/)
 * Ziyu -- [Home Page](https://fmundergrad.hunter.cuny.edu/~ziyuw/)
-* Qijaun -- [Home Page](https://fmundergrad.hunter.cuny.edu/~yeq/)
+* Qijuan -- [Home Page](https://fmundergrad.hunter.cuny.edu/~yeq/)
 * Elizabeth
