@@ -22,3 +22,4 @@
 * Jiayi -[Assignment 1](https://fmundergrad.hunter.cuny.edu/~linj/Assignment_01.html)
 * Gabrielle -[Assignment 1](https://fmundergrad.hunter.cuny.edu/~barrowg/Assignment_01.html)
 * Antonio- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~lezamaa/webpro2023/Assignment_1.html)
+* Sanzida- [Assignment 1](file:///Users/sanzida/Desktop/MEDP_285/week01/index.html)
