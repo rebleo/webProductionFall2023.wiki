@@ -11,7 +11,7 @@
 * Antonio -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~lezamaa/webpro2023/week3/page1.html)
 * Jiayi -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~linj/assignment_03.html)
 * Wenting -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~linw/medp285/homework3/Assignment_3.1.html)
-* Sandiza
+* Sanzida -- [Assignment 3] (https://file:///Users/sanzida/Desktop/MEDP_285/week03/week3.html)
 * Xiaohan -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~sunx/Assignment_3_Page1.html)
 * Qijuan--[Assignment 3](https://fmundergrad.hunter.cuny.edu/~yeq/assignment_03.html)
 * Elizabeth -- [Assignment 3](https://fmundergrad.hunter.cuny.edu/~defuriae/medp285/week3/Assignment3.html)
