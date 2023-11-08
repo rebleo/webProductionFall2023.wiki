@@ -7,3 +7,4 @@
   * group 5 Sanjana and Nishat -- [Neen](https://neen.glitch.me)
   * group 6 Wenting & Jiayi -- [presentation](https://fmundergrad.hunter.cuny.edu/~linw/medp285/Project/index_.html)
   * group 7 Samantha & Xiaohan -- [Nasty Nets](https://fmundergrad.hunter.cuny.edu/~sunx/midtermproject_page1.html)
+  * group 8 Elizabeth & Sanzida -- [EverythingIveEverWantedtoKnow.com] (https://fmundergrad.hunter.cuny.edu/~defuriae/medp285/midterm/slides/title-card.html)
