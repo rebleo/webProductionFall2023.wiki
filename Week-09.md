@@ -10,5 +10,10 @@
   * Wireframe(s)
   * Design strategy
   * Research and include specific libraries, CSS properties and JS functions y'all plan to utilize
-  * Post a link to your slidedeck [here]
+  * Post a link to your slidedeck below
+
+##### Final project proposals:
+* one 
+* two 
+* etc
   
