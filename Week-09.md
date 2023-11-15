@@ -13,7 +13,7 @@
   * Post a link to your slidedeck below
 
 ##### Final project proposals:
-* one 
+* Sanjana  -- [Project Proposal](https://fmundergrad.hunter.cuny.edu/~Sanjanah/projectproposal.html)
 * two 
 * etc
   
