@@ -20,5 +20,6 @@
 * Alba -- [Final Project](https://fmundergrad.hunter.cuny.edu/~gonzaleza/House_of_Leonarda/index.html)
 * Wenting -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linw/medp285/Final_Proposal/Page1.html)
 * Xiaohan -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~sunx/proposal_page1.html)
+* Wanyun -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~dongw/ppconcept.html)
 * etc
   
