@@ -15,6 +15,6 @@
 ##### Final project proposals:
 * Sanjana  -- [Project Proposal](https://fmundergrad.hunter.cuny.edu/~Sanjanah/projectproposal.html)
 * Nishat -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~jahann/ProjectProposal.html)
-* Anthony -- [Final Project Proposal & Plan + Draft (https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/FinalDraft.html)
+* Anthony -- [Final Project Proposal & Plan + Draft](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/FinalDraft.html)
 * etc
   
