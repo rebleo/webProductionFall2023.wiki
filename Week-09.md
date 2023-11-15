@@ -14,6 +14,6 @@
 
 ##### Final project proposals:
 * Sanjana  -- [Project Proposal](https://fmundergrad.hunter.cuny.edu/~Sanjanah/projectproposal.html)
-* two 
+* Nishat -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~jahann/ProjectProposal.html)
 * etc
   
