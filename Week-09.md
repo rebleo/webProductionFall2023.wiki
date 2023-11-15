@@ -21,5 +21,5 @@
 * Wenting -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linw/medp285/Final_Proposal/Page1.html)
 * Xiaohan -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~sunx/proposal_page1.html)
 * Wanyun -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~dongw/ppconcept.html)
-* etc
+* Samantha -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~huangsa/medp285/finalprojectproposal/page1.html)
   
