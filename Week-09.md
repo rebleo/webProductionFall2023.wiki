@@ -22,4 +22,5 @@
 * Xiaohan -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~sunx/proposal_page1.html)
 * Wanyun -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~dongw/ppconcept.html)
 * Samantha -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~huangsa/medp285/finalprojectproposal/page1.html)
+* Jiayi -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linj/Proposal.html)
   
