@@ -11,13 +11,14 @@ Final project proposal presentations
 * Wanyun -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~dongw/ppconcept.html)
 * Samantha -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~huangsa/medp285/finalprojectproposal/page1.html)
 * Jiayi -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linj/Proposal.html)
+* Qijuan--[Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~yeq/proposal.html)
 
 #### To turn in:
 * Gabby
 * Antonio
 * Ziyu
 * Sandiza
-* Qijuan
+
 
 #### Assignment:
 * Begin working on your project **in earnest** Come to class next week with your in process project and questions about your code or design.
