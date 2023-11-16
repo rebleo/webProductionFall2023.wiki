@@ -24,4 +24,4 @@
 * Samantha -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~huangsa/medp285/finalprojectproposal/page1.html)
 * Jiayi -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linj/Proposal.html)
 * Sanzida -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~ssanzida/FinalProposal.html)
-  
+* Ziyu -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~ziyuw/Final_Project_Proposal.html)
