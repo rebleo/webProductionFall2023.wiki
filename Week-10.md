@@ -12,6 +12,7 @@ Final project proposal presentations
 * Samantha -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~huangsa/medp285/finalprojectproposal/page1.html)
 * Jiayi -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linj/Proposal.html)
 * Qijuan--[Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~yeq/proposal.html)
+* Elizabeth -- [Final Project Concept](https://fmundergrad.hunter.cuny.edu/~defuriae/medp285/final/final-concept.html)
 
 #### To turn in:
 * Gabby
