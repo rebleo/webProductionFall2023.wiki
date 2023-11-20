@@ -13,11 +13,11 @@ Final project proposal presentations
 * Jiayi -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linj/Proposal.html)
 * Qijuan--[Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~yeq/proposal.html)
 * Elizabeth -- [Final Project Concept](https://fmundergrad.hunter.cuny.edu/~defuriae/medp285/final/final-concept.html)
+* Ziyu -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~ziyuw/Final_Project_Proposal.html)
 
 #### To turn in:
 * Gabby
 * Antonio
-* Ziyu
 * Sandiza
 
 
