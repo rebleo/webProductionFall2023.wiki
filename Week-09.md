@@ -15,7 +15,7 @@
 ##### Final project proposals:
 * Sanjana  -- [Project Proposal](https://fmundergrad.hunter.cuny.edu/~Sanjanah/projectproposal.html)
 * Nishat -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~jahann/ProjectProposal.html)
-* Anthony -- [Final Project Proposal & Plan + Draft](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/FinalDraft.html)
+* Anthony -- [Final Project Proposal & Plan](https://fmundergrad.hunter.cuny.edu/~gonzalezae/thetropics/FinalDraftSketch.html)
 * Britney -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~huiracochab/medp285/FinalProject/proposal/proposal_1.html)
 * Alba -- [Final Project](https://fmundergrad.hunter.cuny.edu/~gonzaleza/House_of_Leonarda/index.html)
 * Wenting -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linw/medp285/Final_Proposal/Page1.html)
