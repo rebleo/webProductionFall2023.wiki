@@ -25,3 +25,4 @@
 * Jiayi -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~linj/Proposal.html)
 * Sanzida -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~ssanzida/FinalProposal.html)
 * Ziyu -- [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~ziyuw/Final_Project_Proposal.html)
+* Qijuan--[Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~yeq/proposal.html)
