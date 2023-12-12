@@ -1,5 +1,5 @@
 please post a link to your final below:
-* Gabby -- 
+
 * Wanyun -- 
 * Alba  -- 
 * Anthony --
