@@ -10,7 +10,6 @@ please post a link to your final below:
 * Antonio -- 
 * Jiayi -- 
 * Wenting -- 
-* Sanzida -- 
 * Xiaohan -- 
 * Qijuan--
 * Elizabeth -- 
