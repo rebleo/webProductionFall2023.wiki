@@ -2,12 +2,12 @@ please post a link to your final below:
 
 * Wanyun -- 
 * Alba  -- -- [Final Project](https://fmundergrad.hunter.cuny.edu/~gonzaleza/House_of_Leonarda/index.html)
-* Anthony --
+* Anthony -- 
 * Samantha --
 * Britney -- 
 * Sanjana -- [Final Project](https://fmundergrad.hunter.cuny.edu/~Sanjanah/finalproject.html)
 * Nishat -- 
-* Antonio -- 
+* Antonio -- [Final Project](https://fmundergrad.hunter.cuny.edu/~lezamaa/webpro2023/final_project/index.html)
 * Jiayi -- 
 * Wenting -- 
 * Xiaohan -- 
