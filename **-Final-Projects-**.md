@@ -4,7 +4,7 @@ please post a link to your final below:
 * Alba  -- -- [Final Project](https://fmundergrad.hunter.cuny.edu/~gonzaleza/House_of_Leonarda/index.html)
 * Anthony -- 
 * Samantha --
-* Britney -- 
+* Britney -- [Final Project](https://fmundergrad.hunter.cuny.edu/~huiracochab/FinalProject/home.html)
 * Sanjana -- [Final Project](https://fmundergrad.hunter.cuny.edu/~Sanjanah/finalproject.html)
 * Nishat --  [Final Project](https://fmundergrad.hunter.cuny.edu/~jahann/homepage.html)
 * Antonio -- [Final Project](https://fmundergrad.hunter.cuny.edu/~lezamaa/webpro2023/final_project/index.html)
