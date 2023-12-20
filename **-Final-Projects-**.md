@@ -9,7 +9,7 @@ please post a link to your final below:
 * Nishat --  [Final Project](https://fmundergrad.hunter.cuny.edu/~jahann/homepage.html)
 * Antonio -- [Final Project](https://fmundergrad.hunter.cuny.edu/~lezamaa/webpro2023/final_project/index.html)
 * Jiayi -- 
-* Wenting -- 
+* Wenting -- [Final Project](https://fmundergrad.hunter.cuny.edu/~linw/medp285/Final_Project/home.html)
 * Xiaohan -- [Final Project](https://fmundergrad.hunter.cuny.edu/~sunx/final_homepage.html)
 * Qijuan--
 * Elizabeth -- 
