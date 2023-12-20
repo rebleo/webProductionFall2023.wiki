@@ -11,6 +11,6 @@ please post a link to your final below:
 * Jiayi -- 
 * Wenting -- [Final Project](https://fmundergrad.hunter.cuny.edu/~linw/medp285/Final_Project/home.html)
 * Xiaohan -- [Final Project](https://fmundergrad.hunter.cuny.edu/~sunx/final_homepage.html)
-* Qijuan--
+* Qijuan-- [Stray Cat](https://fmundergrad.hunter.cuny.edu/~yeq/final.html )
 * Elizabeth -- 
 * Ziyu -- 
