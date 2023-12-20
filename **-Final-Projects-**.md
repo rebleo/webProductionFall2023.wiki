@@ -3,7 +3,7 @@ please post a link to your final below:
 * Wanyun -- 
 * Alba  -- -- [Final Project](https://fmundergrad.hunter.cuny.edu/~gonzaleza/House_of_Leonarda/index.html)
 * Anthony -- 
-* Samantha --
+* Samantha -- [Final Project](https://fmundergraduate.hunter.cuny.edu/~huangsa/medp285/finalproject/index.html)
 * Britney -- [Final Project](https://fmundergrad.hunter.cuny.edu/~huiracochab/FinalProject/home.html)
 * Sanjana -- [Final Project](https://fmundergrad.hunter.cuny.edu/~Sanjanah/finalproject.html)
 * Nishat --  [Final Project](https://fmundergrad.hunter.cuny.edu/~jahann/homepage.html)
