@@ -5,7 +5,7 @@ please post a link to your final below:
 * Anthony --
 * Samantha --
 * Britney -- 
-* Sanjana -- 
+* Sanjana -- [Final Project](https://fmundergrad.hunter.cuny.edu/~Sanjanah/finalproject.html)
 * Nishat -- 
 * Antonio -- 
 * Jiayi -- 
