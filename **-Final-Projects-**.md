@@ -1,6 +1,6 @@
 please post a link to your final below:
 
-* Wanyun -- [Final Project](http://127.0.0.1:5500/findex.html)
+* Wanyun -- [Final Project](https://fmundergrad.hunter.cuny.edu/~dongw/findex.html)
 * Alba  -- -- [Final Project](https://fmundergrad.hunter.cuny.edu/~gonzaleza/House_of_Leonarda/index.html)
 * Anthony -- [Afrofuturism In Modern Media](https://afrofuturism-in-modern-media.webflow.io/)
 * Samantha -- [Final Project](https://fmundergraduate.hunter.cuny.edu/~huangsa/medp285/finalproject/index.html)
